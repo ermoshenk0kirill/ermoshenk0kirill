@@ -1,9 +1,23 @@
-# About Me
+<h1 align="center">
+  Hi there, I'm
+  <a href="https://github.com/ermoshenk0kirill">Kirill</a>
+  <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" alt="Hi">
+</h1>
 
-[![EN](https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge)](README.md)
-[![RU](https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge)](README.ru.md)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=9AECF7&background=FFFFFF00&center=true&vCenter=true&width=900&lines=Frontend+Developer;Building+modern+web+applications;React+%26+TypeScript+enthusiast" alt="Typing SVG">
+  </a>
+</p>
 
-Hi, I'm **Kirill Ermoshenko**, a Frontend Developer passionate about creating modern, responsive, and user-friendly web applications.
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge" alt="English">
+  </a>
+  <a href="README.ru.md">
+    <img src="https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge" alt="Русский">
+  </a>
+</p>
 
 I enjoy turning ideas into functional interfaces, writing clean and maintainable code, and continuously improving my development skills. I'm always exploring new technologies and tools to build better digital experiences.
 
