@@ -1,9 +1,23 @@
-# Обо мне
+<h1 align="center">
+  Привет, я
+  <a href="https://github.com/ermoshenk0kirill">Кирилл</a>
+  <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" alt="Привет">
+</h1>
 
-[![EN](https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge)](README.md)
-[![RU](https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge)](README.ru.md)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=22&amp;pause=1000&amp;color=9AECF7&amp;background=FFFFFF00&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Frontend-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%3B%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E+%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5+%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%3BReact+%D0%B8+TypeScript" alt="Анимированный текст">
+  </a>
+</p>
 
-Привет! Меня зовут **Кирилл Ермошенко**. Я Frontend-разработчик, увлечённый созданием современных, адаптивных и удобных веб-приложений.
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge" alt="English">
+  </a>
+  <a href="README.ru.md">
+    <img src="https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge" alt="Русский">
+  </a>
+</p>
 
 Мне нравится превращать идеи в функциональные интерфейсы, писать чистый и поддерживаемый код, а также постоянно развивать свои навыки. Я изучаю новые технологии и инструменты, чтобы создавать качественные цифровые продукты.
 
