@@ -1,4 +1,4 @@
-# 👋 About Me
+# About Me
 
 [![EN](https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge)](README.md)
 [![RU](https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge)](README.ru.md)
@@ -32,14 +32,14 @@ I enjoy turning ideas into functional interfaces, writing clean and maintainable
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 🧪 Testing & Databases
+###  Testing & Databases
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 🎯 Other Skills
+###  Other Skills
 
 - UI Development
 - Responsive Web Design
@@ -63,7 +63,7 @@ I enjoy turning ideas into functional interfaces, writing clean and maintainable
   </tbody>
 </table>
 
-## 🤝 Connect with Me
+## Connect with Me
 
 <div align="center">
   <a href="https://github.com/ermoshenk0kirill">
