@@ -1,4 +1,4 @@
-# 👋 Обо мне
+# Обо мне
 
 [![EN](https://img.shields.io/badge/LANGUAGE-EN-1f6feb?style=for-the-badge)](README.md)
 [![RU](https://img.shields.io/badge/LANGUAGE-RU-dc3545?style=for-the-badge)](README.ru.md)
@@ -32,20 +32,20 @@
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 🧪 Тестирование и базы данных
+### Тестирование и базы данных
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 🎯 Дополнительные навыки
+### Дополнительные навыки
 
 - Разработка пользовательских интерфейсов (UI Development)
 - Адаптивная веб-разработка (Responsive Web Design)
 - Английский язык
 
-## 📊 Статистика GitHub
+## Статистика GitHub
 
 <table>
   <tbody>
@@ -63,7 +63,7 @@
   </tbody>
 </table>
 
-## 🤝 Связаться со мной
+## Связаться со мной
 
 <div align="center">
   <a href="https://github.com/ermoshenk0kirill">
